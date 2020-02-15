@@ -36,4 +36,5 @@ Welcome to the persistant-information wiki!
 ## 3.Electronic circuit diagram 
 
 ## 4.Flow chart
+![](https://github.com/pavanvka/persistant-information/blob/master/flow%20chart.docx)
 
