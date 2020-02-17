@@ -29,7 +29,9 @@ Welcome to the persistant-information wiki!
 |8.|DC motor|-||5-6||-|
 |9.|stepper motor|-|1-2||-|
 |10.|LCD|-|1||-||
-|11.|sensors|-|5||-|
+|11.||-|5||-|
+|12|
+
 
 
 
