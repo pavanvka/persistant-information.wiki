@@ -39,4 +39,5 @@ Welcome to the persistant-information wiki!
 
 ## 4.Flow chart
 ![](https://github.com/pavanvka/persistant-information/blob/master/flow%20chart.docx)
+![](![](https://github.com/pavanvka/persistant-information/blob/master/flow%20chart.docx))
 
